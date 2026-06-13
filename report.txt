@@ -1,0 +1,15 @@
+STUDENT PERFORMANCE REPORT
+===========================
+Average Grade: 76.75
+Highest Grade: 91
+Lowest Grade: 65
+===========================
+Top Student: Mary (91)
+Lowest Student: John (65)
+===========================
+Course
+Business       1
+Computing      2
+Engineering    1
+dtype: int64
+===========================
