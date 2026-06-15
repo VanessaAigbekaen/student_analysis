@@ -9,7 +9,6 @@ for x in lines:
     parts = x.split(",")
     name = parts[0]
     grade = parts[3]
-    print(name+ ": " +grade+ "\n")
 
 #Average grade
 def average_grade():
@@ -25,9 +24,6 @@ def average_grade():
     return totalGrade   
 
 average = average_grade()
-print("STUDENT PERFORMANCE REPORT")
-print("===========================\n")
-print(f"The average grade is {average}")
 
 # Higest Grade
 def top_student():
@@ -45,7 +41,6 @@ def top_student():
     return maxGrade, nameOfTopStudent  
 
 maxGrade, nameOfTopStudent = top_student()
-print(f"Top Student: {nameOfTopStudent} ({maxGrade})")
 
 # Lowest Grade
 def min_grade():
@@ -62,14 +57,12 @@ def min_grade():
     return minGrade, nameOfStudent
 
 lowestGrade, nameOfStudent = min_grade()
-print(f"Lowest Student: {nameOfStudent} ({lowestGrade})")
 
 # How many students per course
 def num_students_per_course():
     data = pd.read_csv("students.csv")
     return data.groupby("Course").size()
 
-print(num_students_per_course())
 print("\n===========================")
 
 # Writing Report
